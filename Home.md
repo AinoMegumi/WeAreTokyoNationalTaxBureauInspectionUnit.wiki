@@ -51,11 +51,11 @@ Aキー←キー：左へ
 
 - Surcharge
 
-追徴金、簡単に言うと、申告を誤魔化したり無申告でいることで免れた税金の金額です。
+追徴金、簡単に言うと、申告を誤魔化したり無申告でいることで免れた税金の金額です。5000万円から30億円まで設定可能です。
 
 - StatutoryDueDate
 
-法定納期限、つまり税金の納付期限です。各税金の法定納期限は[こちら](https://www.nta.go.jp/tetsuzuki/shinsei/annai/nozei-shomei/annai/24200042/noufu_kigen.htm)を参照してください。
+法定納期限、つまり税金の納付期限です。各税金の法定納期限は[こちら](https://www.nta.go.jp/taxes/nozei/nofu/24200042/noufu_kigen.htm)を参照してください。
 
 - ForcedInvestigation
 
@@ -103,10 +103,10 @@ Aキー←キー：左へ
 
 3 : 1億円
 
-4 : 金の延べ棒
+4 : 金の延べ棒1kg(500万円)
 
 5 : 裏帳簿
 
-6 : 通帳
+6 : 通帳(1000万円)
 
 7 : 印鑑
